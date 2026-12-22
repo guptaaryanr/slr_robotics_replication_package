@@ -12,8 +12,9 @@ keywords:
   - robotics software
   - energy efficiency
   - sustainability
-version: "v1.0.0"
-date-released: "2025-08-16"
+version: "v1.0.1"
+date-released: "2025-08-20"
+doi: "10.5281/zenodo.16907564"
 preferred-citation:
   type: article
   title: "Energy Efficiency in Robotics Software: A Systematic Literature Review (2020-2024)"
