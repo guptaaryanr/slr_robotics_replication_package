@@ -1,6 +1,6 @@
 # Energy Efficiency in Robotics Software: SLR (2020-2024) - Replication Package
 
-This repository contains the **minimal, frozen artifacts** and **scripts** to reproduce the analysis, figures, and tables for our systematic literature review (SLR) “Energy Efficiency in Robotics Software: A Systematic Literature Review From 2020 Onward.”
+This repository contains the **minimal, frozen artifacts** and **scripts** to reproduce the analysis, figures, and tables for our systematic literature review (SLR) “Energy Efficiency in Robotics Software: A Systematic Literature Review (2020–2024).”
 
 - **Paper:** https://arxiv.org/abs/2508.12170
 - **Release tag:** [v1.0.1](https://github.com/guptaaryanr/slr_robotics_replication_package/releases/tag/v1.0.1)
