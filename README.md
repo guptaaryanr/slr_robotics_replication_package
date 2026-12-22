@@ -3,7 +3,8 @@
 This repository contains the **minimal, frozen artifacts** and **scripts** to reproduce the analysis, figures, and tables for our systematic literature review (SLR) “Energy Efficiency in Robotics Software: A Systematic Literature Review From 2020 Onward.”
 
 - **Paper:** https://arxiv.org/abs/2508.12170
-- **Release tag:** v1.0.0
+- **Release tag:** [v1.0.1](https://github.com/guptaaryanr/slr_robotics_replication_package/releases/tag/v1.0.1)
+- **Replication package DOI:** https://doi.org/10.5281/zenodo.16907564
 - **Contact:** Aryan Gupta, guptaaryanr@gmail.com
 - **ORCID:** 0009-0001-8179-5145
 - **License:** Code MIT; data CC BY 4.0 (see `LICENSE`)
@@ -12,7 +13,7 @@ This repository contains the **minimal, frozen artifacts** and **scripts** to re
 - `data/` - frozen CSV/JSONL used in the paper (search, screening, snowballing, extraction, final corpus).
 - `code/` - small scripts to regenerate results or re-run parts of the pipeline.
 - `results/` - final figures and tables exactly as used in the paper.
-- `config/` - inclusion/exclusion rules and the extraction schema (`scheme.json`).
+- `config/` - inclusion/exclusion rules and the extraction schema (`schema.json`).
 - `env/` - `requirements.txt` (pinned) and `versions.txt` (tool & model versions).
 
 > We **do not** distribute paper PDFs. Use the DOIs in `data/corpus/final_79_metadata.csv` to obtain texts.
